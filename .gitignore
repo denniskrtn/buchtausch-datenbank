@@ -1,0 +1,7 @@
+# Nicht ins Repository: Abgabeordner, Word-Quellen und Diagrammquellen
+Abgabe/
+Dokumente/
+ERM/
+
+# Sperrdateien von Word
+~$*

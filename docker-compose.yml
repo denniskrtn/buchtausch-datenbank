@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: buchtausch-db
+    environment:
+      POSTGRES_DB: buchtausch
+      POSTGRES_USER: buchtausch
+      POSTGRES_PASSWORD: buchtausch
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d:ro
+      - ./tests:/tests:ro
+      - buchtausch-daten:/var/lib/postgresql/data
+
+volumes:
+  buchtausch-daten:
